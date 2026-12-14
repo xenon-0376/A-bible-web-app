@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Array Search Input</title>
+  <style>
+    body { font-family: sans-serif; max-width: 400px; margin: 40px auto; }
+    input { width: 100%; padding: 10px; font-size: 16px; box-sizing: border-box; }
+    ul { list-style: none; padding: 0; margin-top: 15px; }
+    li { padding: 8px; border-bottom: 1px solid #ddd; }
+  </style>
+</head>
+<body>
+
+  <input type="text" id="searchInput" placeholder="Search items..." />
+  <ul id="resultsList"></ul>
+
+  <script>
+    const items = [
+      "Apple",
+      "Banana",
+      "Cherry",
+      "Date",
+      "Elderberry",
+      "Fig",
+      "Grape"
+    ];
+
+    const searchInput = document.getElementById("searchInput");
+    const resultsList = document.getElementById("resultsList");
+
+    function renderList(filteredItems) {
+      resultsList.innerHTML = "";
+
+      if (filteredItems.length === 0) {
+        resultsList.innerHTML = "<li>No matching results found</li>";
+        return;
+      }
+
+      filteredItems.forEach(item => {
+        const li = document.createElement("li");
+        li.textContent = item;
+        resultsList.appendChild(li);
+      });
+    }
+
+    searchInput.addEventListener("input", (e) => {
+      const query = e.target.value.toLowerCase().trim();
+      const filtered = items.filter(item =>
+        item.toLowerCase().includes(query)
+      );
+      renderList(filtered);
+    });
+
+    // Render full list initially
+    renderList(items);
+  </script>
+
+</body>
+</html>

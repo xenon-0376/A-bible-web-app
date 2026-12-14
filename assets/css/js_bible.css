@@ -1,0 +1,118 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: "Averia Libre", system-ui;
+}
+
+body{
+    font-family: sans-serif;
+    margin: 40px auto; 
+}
+input {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 15px;
+}
+li {
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    text-align:center; 
+    padding:2rem 8rem 0rem 8rem;  
+    border: 2px solid white;
+    height: 100vh;
+
+}
+header{
+    background-color:rgb(4, 73, 73);
+    padding:3rem;
+    text-align:center;
+    border-bottom: 2px solid rgb(4, 73, 73);
+    border-radius: 20px 20px 0px 0px;
+    padding-bottom: 2rem;
+}
+h1{
+    color:white; 
+}
+.controls{
+    background-color:rgba(198, 162, 162, 0.187);
+    height:150px;
+    padding: 0.5rem;  
+}
+
+.content{
+    padding: 7rem;
+    background-color:white;
+    border-radius: 0px 0px 20px 20px;
+}
+select{
+    padding: 0.5rem;
+    border-radius: 5px;
+    border: 1px solid rgb(4, 73, 73);
+}
+
+.loading{
+    color:grey;
+}
+
+
+
+
+/* AI ASSITANCE */
+.search-section {
+    width: 100%;
+    margin-top: 20px;
+}
+
+#searchInput {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid rgb(4, 73, 73);
+    border-radius: 8px;
+    outline: none;
+}
+
+#resultsList {
+    width: 100%;
+    max-height: 400px;
+    overflow-y: auto;
+    margin-top: 10px;
+    text-align: left;
+}
+
+#resultsList li {
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+    cursor: pointer;
+}
+
+#resultsList li:hover {
+    background-color: rgba(4, 73, 73, 0.08);
+}
+
+.result-reference {
+    display: block;
+    color: rgb(4, 73, 73);
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.result-text {
+    color: #444;
+    line-height: 1.6;
+}
+
+.no-results {
+    color: grey;
+    text-align: center;
+}
